@@ -1,0 +1,9 @@
+{"outages":[
+{"outageId":"2890475","outageType":"Planned","point":{"c":"54.04987,-6.42729"},"location":"Jenkinstown","plannerGroup":"Drogheda,Dundalk","numCustAffected":40,"startTime":"03/12/2026 09:35","estRestoreTime":"03/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2890567","outageType":"Planned","point":{"c":"52.83666,-6.95087"},"location":"Graigue","plannerGroup":"Kilkenny","numCustAffected":13,"startTime":"03/12/2026 11:06","estRestoreTime":"03/12/2026 16:30","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"CONNECT NEW CUSTOMERS"},
+{"outageId":"2891263","outageType":"Restored","point":{"c":"52.28913160293,-7.313351972115"},"location":"Portlaw","plannerGroup":"Waterford","numCustAffected":44,"startTime":"04/12/2026 19:44","estRestoreTime":"04/12/2026 23:30","statusMessage":"","restoreTime":"04/12/2026 23:28","plannedOutageReason":""},
+{"outageId":"2891277","outageType":"Restored","point":{"c":"53.612345948034,-6.676936474786"},"location":"Abbeyland","plannerGroup":"Drogheda","numCustAffected":14,"startTime":"04/12/2026 21:02","estRestoreTime":"05/12/2026 00:00","statusMessage":"","restoreTime":"05/12/2026 01:00","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-05T01:27:06Z","outages":[0,1,2,3]}
+]}
