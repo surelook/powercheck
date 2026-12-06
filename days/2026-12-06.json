@@ -13,10 +13,16 @@
 {"outageId":"2891509","outageType":"Restored","point":{"c":"53.774396375681,-8.238945190729"},"location":"Roscommon","plannerGroup":"Longford","numCustAffected":13,"startTime":"06/12/2026 11:34","estRestoreTime":"06/12/2026 14:30","statusMessage":"","restoreTime":"06/12/2026 13:29","plannedOutageReason":""},
 {"outageId":"2891513","outageType":"Restored","point":{"c":"54.000971996946,-6.475235235127"},"location":"Dundalk","plannerGroup":"Dundalk","numCustAffected":50,"startTime":"06/12/2026 12:01","estRestoreTime":"06/12/2026 14:30","statusMessage":"","restoreTime":"06/12/2026 15:05","plannedOutageReason":""},
 {"outageId":"2891516","outageType":"Restored","point":{"c":"52.86760628751,-8.031291487493"},"location":"Toomevara","plannerGroup":"Roscrea","numCustAffected":1154,"startTime":"06/12/2026 12:21","estRestoreTime":"06/12/2026 13:30","statusMessage":"","restoreTime":"06/12/2026 12:40","plannedOutageReason":""},
-{"outageId":"2891527","outageType":"Restored","point":{"c":"53.758288532965,-8.454440827202"},"location":"Castlerea","plannerGroup":"Longford","numCustAffected":1834,"startTime":"06/12/2026 13:25","estRestoreTime":"06/12/2026 14:30","statusMessage":"","restoreTime":"06/12/2026 13:49","plannedOutageReason":""}
+{"outageId":"2891527","outageType":"Restored","point":{"c":"53.758288532965,-8.454440827202"},"location":"Castlerea","plannerGroup":"Longford","numCustAffected":1834,"startTime":"06/12/2026 13:25","estRestoreTime":"06/12/2026 14:30","statusMessage":"","restoreTime":"06/12/2026 13:49","plannedOutageReason":""},
+{"outageId":"2891456","outageType":"Fault","point":{"c":"51.87891,-8.85946"},"location":"Macroom","plannerGroup":"Bandon","numCustAffected":27,"startTime":"06/12/2026 07:39","estRestoreTime":"07/12/2026 13:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2891562","outageType":"Restored","point":{"c":"51.830647755981,-8.310558739122"},"location":"Factory Cross","plannerGroup":"Bandon,Cork","numCustAffected":12,"startTime":"06/12/2026 17:45","estRestoreTime":"06/12/2026 22:00","statusMessage":"","restoreTime":"06/12/2026 21:23","plannedOutageReason":""},
+{"outageId":"2891564","outageType":"Restored","point":{"c":"52.654181033062,-7.964771781417"},"location":"Holycross Road","plannerGroup":"Thurles","numCustAffected":11,"startTime":"06/12/2026 18:15","estRestoreTime":"06/12/2026 21:00","statusMessage":"","restoreTime":"06/12/2026 19:40","plannedOutageReason":""},
+{"outageId":"2891565","outageType":"Restored","point":{"c":"53.352177476221,-6.926832213428"},"location":"Dunfirth","plannerGroup":"Dublin North,Mullingar,Tullamore","numCustAffected":14,"startTime":"06/12/2026 18:27","estRestoreTime":"06/12/2026 19:45","statusMessage":"","restoreTime":"06/12/2026 20:02","plannedOutageReason":""},
+{"outageId":"2891568","outageType":"Restored","point":{"c":"53.199869751598,-6.110145852578"},"location":"Bray","plannerGroup":"Dublin South","numCustAffected":219,"startTime":"06/12/2026 18:56","estRestoreTime":"06/12/2026 23:00","statusMessage":"","restoreTime":"06/12/2026 21:45","plannedOutageReason":""}
 ],
 "snapshots":[
 {"at":"2026-12-06T00:03:43Z","outages":[0,1,2,3,4,5,6,7]},
 {"at":"2026-12-06T07:22:52Z","outages":[0,1,2,4]},
-{"at":"2026-12-06T16:29:30Z","outages":[0,1,8,9,10,11,12,13,14]}
+{"at":"2026-12-06T16:29:30Z","outages":[0,1,8,9,10,11,12,13,14]},
+{"at":"2026-12-06T22:51:51Z","outages":[0,1,15,16,17,18,19]}
 ]}
