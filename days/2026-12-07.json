@@ -1,0 +1,10 @@
+{"outages":[
+{"outageId":"2890475","outageType":"Planned","point":{"c":"54.04987,-6.42729"},"location":"Jenkinstown","plannerGroup":"Drogheda,Dundalk","numCustAffected":40,"startTime":"03/12/2026 09:35","estRestoreTime":"03/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2890567","outageType":"Planned","point":{"c":"52.83666,-6.95087"},"location":"Graigue","plannerGroup":"Kilkenny","numCustAffected":13,"startTime":"03/12/2026 11:06","estRestoreTime":"03/12/2026 16:30","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"CONNECT NEW CUSTOMERS"},
+{"outageId":"2891456","outageType":"Fault","point":{"c":"51.87891,-8.85946"},"location":"Macroom","plannerGroup":"Bandon","numCustAffected":27,"startTime":"06/12/2026 07:39","estRestoreTime":"07/12/2026 13:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2891588","outageType":"Restored","point":{"c":"53.345510862659,-6.260014685801"},"location":"Bedford Row","plannerGroup":"Dublin Central,Dundalk","numCustAffected":259,"startTime":"07/12/2026 00:18","estRestoreTime":"07/12/2026 01:30","statusMessage":"","restoreTime":"07/12/2026 00:51","plannedOutageReason":""},
+{"outageId":"2891593","outageType":"Restored","point":{"c":"53.343123923617,-6.264101793987"},"location":"Bedford Row","plannerGroup":"Dublin Central,Dundalk","numCustAffected":122,"startTime":"07/12/2026 00:59","estRestoreTime":"07/12/2026 04:30","statusMessage":"","restoreTime":"07/12/2026 01:08","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-07T03:52:33Z","outages":[0,1,2,3,4]}
+]}
