@@ -1,0 +1,9 @@
+{"outages":[
+{"outageId":"2890475","outageType":"Planned","point":{"c":"54.04987,-6.42729"},"location":"Jenkinstown","plannerGroup":"Drogheda,Dundalk","numCustAffected":40,"startTime":"03/12/2026 09:35","estRestoreTime":"03/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2891732","outageType":"Planned","point":{"c":"52.6162,-8.27235"},"location":"Cappamore","plannerGroup":"Roscrea,Thurles","numCustAffected":58,"startTime":"07/12/2026 10:11","estRestoreTime":"07/12/2026 15:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"UPGRADE THE NETWORK"},
+{"outageId":"2891772","outageType":"Fault","point":{"c":"53.35627,-6.43964"},"location":"Lucan East","plannerGroup":"Dublin North","numCustAffected":120,"startTime":"07/12/2026 11:09","estRestoreTime":"07/12/2026 17:15","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2892023","outageType":"Restored","point":{"c":"53.336660141795,-6.236415881414"},"location":"Pembroke","plannerGroup":"Dublin Central","numCustAffected":117,"startTime":"07/12/2026 23:54","estRestoreTime":"08/12/2026 02:45","statusMessage":"","restoreTime":"08/12/2026 01:56","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-08T03:40:36Z","outages":[0,1,2,3]}
+]}
