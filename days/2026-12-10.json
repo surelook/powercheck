@@ -1,0 +1,9 @@
+{"outages":[
+{"outageId":"2890475","outageType":"Planned","point":{"c":"54.04987,-6.42729"},"location":"Jenkinstown","plannerGroup":"Drogheda,Dundalk","numCustAffected":40,"startTime":"03/12/2026 09:35","estRestoreTime":"03/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2892588","outageType":"Planned","point":{"c":"52.65999,-7.22956"},"location":"Mcdonagh","plannerGroup":"Kilkenny","numCustAffected":89,"startTime":"09/12/2026 10:28","estRestoreTime":"09/12/2026 18:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2892823","outageType":"Restored","point":{"c":"53.139144736291,-6.838039135552"},"location":"Kildare","plannerGroup":"Portlaoise,Tullamore","numCustAffected":97,"startTime":"09/12/2026 20:20","estRestoreTime":"10/12/2026 02:00","statusMessage":"","restoreTime":"10/12/2026 00:02","plannedOutageReason":""},
+{"outageId":"2892834","outageType":"Fault","point":{"c":"53.32054,-6.31911"},"location":"Crumlin","plannerGroup":"Dublin Central","numCustAffected":60,"startTime":"09/12/2026 22:29","estRestoreTime":"10/12/2026 12:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-10T03:38:07Z","outages":[0,1,2,3]}
+]}
