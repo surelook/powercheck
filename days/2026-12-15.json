@@ -1,0 +1,9 @@
+{"outages":[
+{"outageId":"2890475","outageType":"Planned","point":{"c":"54.04987,-6.42729"},"location":"Jenkinstown","plannerGroup":"Drogheda,Dundalk","numCustAffected":40,"startTime":"03/12/2026 09:35","estRestoreTime":"03/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2893504","outageType":"Planned","point":{"c":"53.91051,-8.14409"},"location":"Carrick On Shannon","plannerGroup":"Longford,Sligo","numCustAffected":23,"startTime":"11/12/2026 11:20","estRestoreTime":"11/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"CONNECT NEW CUSTOMERS"},
+{"outageId":"2894021","outageType":"Fault","point":{"c":"52.36403,-6.64169"},"location":"Wexford","plannerGroup":"Enniscorthy","numCustAffected":14,"startTime":"14/12/2026 08:18","estRestoreTime":"14/12/2026 17:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2894308","outageType":"Fault","point":{"c":"52.18113,-8.91066"},"location":"Kanturk","plannerGroup":"Killarney","numCustAffected":91,"startTime":"14/12/2026 16:08","estRestoreTime":"","statusMessage":"We apologise for the loss of supply. We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-15T07:35:40Z","outages":[0,1,2,3]}
+]}
