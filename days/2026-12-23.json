@@ -1,0 +1,9 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2897558","outageType":"Planned","point":{"c":"53.57881,-6.40451"},"location":"Baltrasna","plannerGroup":"Dublin North","numCustAffected":29,"startTime":"22/12/2026 09:01","estRestoreTime":"22/12/2026 17:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2897592","outageType":"Planned","point":{"c":"53.49387,-7.88846"},"location":"Bushfield","plannerGroup":"Athlone","numCustAffected":19,"startTime":"22/12/2026 10:05","estRestoreTime":"22/12/2026 17:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"IMPROVE QUALITY OF SUPPLY"},
+{"outageId":"2897772","outageType":"Fault","point":{"c":"53.74901,-8.34507"},"location":"Castlerea","plannerGroup":"Longford","numCustAffected":98,"startTime":"22/12/2026 16:11","estRestoreTime":"22/12/2026 18:30","statusMessage":"We apologise for the loss of supply. We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-23T02:54:37Z","outages":[0,1,2,3]}
+]}
