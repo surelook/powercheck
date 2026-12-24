@@ -1,0 +1,11 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2898192","outageType":"Restored","point":{"c":"52.353338241872,-8.688255611847"},"location":"Charleville","plannerGroup":"Fermoy,Newcastlewest","numCustAffected":38,"startTime":"23/12/2026 18:10","estRestoreTime":"23/12/2026 22:30","statusMessage":"","restoreTime":"23/12/2026 22:24","plannedOutageReason":""},
+{"outageId":"2898203","outageType":"Restored","point":{"c":"53.327402779348,-7.122780291046"},"location":"Edenderry","plannerGroup":"Mullingar,Tullamore","numCustAffected":94,"startTime":"23/12/2026 18:54","estRestoreTime":"23/12/2026 20:00","statusMessage":"","restoreTime":"23/12/2026 22:54","plannedOutageReason":""},
+{"outageId":"2898212","outageType":"Restored","point":{"c":"53.328958396915,-7.123989356389"},"location":"Edenderry","plannerGroup":"Mullingar,Tullamore","numCustAffected":76,"startTime":"23/12/2026 19:09","estRestoreTime":"23/12/2026 20:30","statusMessage":"","restoreTime":"23/12/2026 21:57","plannedOutageReason":""},
+{"outageId":"2898229","outageType":"Fault","point":{"c":"53.28176,-6.1236"},"location":"Sallynoggin Road","plannerGroup":"Dublin South","numCustAffected":403,"startTime":"23/12/2026 19:15","estRestoreTime":"24/12/2026 12:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2898267","outageType":"Restored","point":{"c":"54.148024897938,-8.594178798977"},"location":"Collooney","plannerGroup":"Ballina,Sligo","numCustAffected":12,"startTime":"23/12/2026 23:47","estRestoreTime":"24/12/2026 02:00","statusMessage":"","restoreTime":"24/12/2026 00:59","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-24T01:54:01Z","outages":[0,1,2,3,4,5]}
+]}
