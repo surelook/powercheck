@@ -7,5 +7,6 @@
 {"outageId":"2898562","outageType":"Restored","point":{"c":"54.070757937209,-9.368321673765"},"location":"Crossmolina","plannerGroup":"Ballina","numCustAffected":20,"startTime":"24/12/2026 22:42","estRestoreTime":"25/12/2026 01:45","statusMessage":"","restoreTime":"25/12/2026 00:01","plannedOutageReason":""}
 ],
 "snapshots":[
-{"at":"2026-12-25T00:47:48Z","outages":[0,1,2,3,4,5]}
+{"at":"2026-12-25T00:47:48Z","outages":[0,1,2,3,4,5]},
+{"at":"2026-12-25T07:10:41Z","outages":[0,4]}
 ]}
