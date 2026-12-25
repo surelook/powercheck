@@ -1,0 +1,11 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2898539","outageType":"Restored","point":{"c":"52.815675038999,-9.45754880148"},"location":"Milltown Malbay","plannerGroup":"Ennis","numCustAffected":115,"startTime":"24/12/2026 19:41","estRestoreTime":"24/12/2026 21:30","statusMessage":"","restoreTime":"24/12/2026 21:15","plannedOutageReason":""},
+{"outageId":"2898541","outageType":"Fault","point":{"c":"53.39327,-6.49544"},"location":"Moneycooley","plannerGroup":"Dublin North","numCustAffected":26,"startTime":"24/12/2026 19:42","estRestoreTime":"25/12/2026 00:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2898552","outageType":"Restored","point":{"c":"53.366135537685,-8.793732779112"},"location":"Claregalway","plannerGroup":"Galway,Tuam","numCustAffected":48,"startTime":"24/12/2026 20:38","estRestoreTime":"24/12/2026 23:00","statusMessage":"","restoreTime":"24/12/2026 22:12","plannedOutageReason":""},
+{"outageId":"2898553","outageType":"Fault","point":{"c":"51.87333,-8.41499"},"location":"Douglas","plannerGroup":"Bandon,Cork","numCustAffected":85,"startTime":"24/12/2026 20:46","estRestoreTime":"25/12/2026 05:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2898562","outageType":"Restored","point":{"c":"54.070757937209,-9.368321673765"},"location":"Crossmolina","plannerGroup":"Ballina","numCustAffected":20,"startTime":"24/12/2026 22:42","estRestoreTime":"25/12/2026 01:45","statusMessage":"","restoreTime":"25/12/2026 00:01","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-25T00:47:48Z","outages":[0,1,2,3,4,5]}
+]}
