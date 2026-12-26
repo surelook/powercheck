@@ -1,0 +1,7 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2898721","outageType":"Fault","point":{"c":"53.89002,-7.75923"},"location":"Mohill","plannerGroup":"Sligo","numCustAffected":45,"startTime":"25/12/2026 15:58","estRestoreTime":"26/12/2026 12:15","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-26T03:39:35Z","outages":[0,1]}
+]}
