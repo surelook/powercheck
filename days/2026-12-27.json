@@ -1,7 +1,13 @@
 {"outages":[
 {"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
-{"outageId":"2898924","outageType":"Restored","point":{"c":"52.277764585153,-6.466417711639"},"location":"Killinick","plannerGroup":"Enniscorthy","numCustAffected":38,"startTime":"26/12/2026 18:35","estRestoreTime":"27/12/2026 02:30","statusMessage":"","restoreTime":"27/12/2026 01:31","plannedOutageReason":""}
+{"outageId":"2898924","outageType":"Restored","point":{"c":"52.277764585153,-6.466417711639"},"location":"Killinick","plannerGroup":"Enniscorthy","numCustAffected":38,"startTime":"26/12/2026 18:35","estRestoreTime":"27/12/2026 02:30","statusMessage":"","restoreTime":"27/12/2026 01:31","plannedOutageReason":""},
+{"outageId":"2898957","outageType":"Restored","point":{"c":"52.999295171969,-6.716021028893"},"location":"Baltinglass","plannerGroup":"Kilkenny,Portlaoise","numCustAffected":509,"startTime":"27/12/2026 06:04","estRestoreTime":"27/12/2026 09:15","statusMessage":"","restoreTime":"27/12/2026 08:22","plannedOutageReason":""},
+{"outageId":"2898960","outageType":"Restored","point":{"c":"53.234864613938,-8.699263212285"},"location":"Loughrea","plannerGroup":"Athlone","numCustAffected":11,"startTime":"27/12/2026 07:16","estRestoreTime":"27/12/2026 10:00","statusMessage":"","restoreTime":"27/12/2026 09:28","plannedOutageReason":""},
+{"outageId":"2898965","outageType":"Restored","point":{"c":"53.017526043058,-6.712412712026"},"location":"Baltinglass","plannerGroup":"Kilkenny,Portlaoise","numCustAffected":17,"startTime":"27/12/2026 06:04","estRestoreTime":"","statusMessage":"","restoreTime":"27/12/2026 07:49","plannedOutageReason":""},
+{"outageId":"2898971","outageType":"Restored","point":{"c":"52.845668723792,-8.797455987899"},"location":"Tulla","plannerGroup":"Ennis,Roscrea","numCustAffected":37,"startTime":"27/12/2026 08:30","estRestoreTime":"27/12/2026 13:00","statusMessage":"","restoreTime":"27/12/2026 09:24","plannedOutageReason":""},
+{"outageId":"2898973","outageType":"Fault","point":{"c":"53.00273,-6.71608"},"location":"Baltinglass","plannerGroup":"Kilkenny,Portlaoise","numCustAffected":83,"startTime":"27/12/2026 08:23","estRestoreTime":"27/12/2026 15:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
 ],
 "snapshots":[
-{"at":"2026-12-27T03:10:31Z","outages":[0,1]}
+{"at":"2026-12-27T03:10:31Z","outages":[0,1]},
+{"at":"2026-12-27T10:07:55Z","outages":[0,2,3,4,5,6]}
 ]}
