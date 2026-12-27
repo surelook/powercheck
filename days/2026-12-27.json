@@ -1,0 +1,7 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2898924","outageType":"Restored","point":{"c":"52.277764585153,-6.466417711639"},"location":"Killinick","plannerGroup":"Enniscorthy","numCustAffected":38,"startTime":"26/12/2026 18:35","estRestoreTime":"27/12/2026 02:30","statusMessage":"","restoreTime":"27/12/2026 01:31","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-27T03:10:31Z","outages":[0,1]}
+]}
