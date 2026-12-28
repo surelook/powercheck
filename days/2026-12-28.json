@@ -9,8 +9,12 @@
 {"outageId":"2899133","outageType":"Restored","point":{"c":"52.917995191831,-8.481044036883"},"location":"Scariff","plannerGroup":"Athlone,Ennis","numCustAffected":91,"startTime":"27/12/2026 20:13","estRestoreTime":"28/12/2026 00:00","statusMessage":"","restoreTime":"27/12/2026 22:57","plannedOutageReason":""},
 {"outageId":"2899135","outageType":"Restored","point":{"c":"52.933742435912,-8.434517654194"},"location":"Scariff","plannerGroup":"Athlone,Ennis","numCustAffected":347,"startTime":"27/12/2026 20:13","estRestoreTime":"28/12/2026 00:00","statusMessage":"","restoreTime":"28/12/2026 00:53","plannedOutageReason":""},
 {"outageId":"2899136","outageType":"Restored","point":{"c":"52.917995191831,-8.481044036883"},"location":"Scariff","plannerGroup":"Athlone,Ennis","numCustAffected":16,"startTime":"27/12/2026 22:57","estRestoreTime":"28/12/2026 00:15","statusMessage":"","restoreTime":"27/12/2026 23:17","plannedOutageReason":""},
-{"outageId":"2899138","outageType":"Restored","point":{"c":"52.926143504462,-8.453721342545"},"location":"Scariff","plannerGroup":"Athlone,Ennis","numCustAffected":75,"startTime":"27/12/2026 22:57","estRestoreTime":"28/12/2026 00:00","statusMessage":"","restoreTime":"28/12/2026 00:25","plannedOutageReason":""}
+{"outageId":"2899138","outageType":"Restored","point":{"c":"52.926143504462,-8.453721342545"},"location":"Scariff","plannerGroup":"Athlone,Ennis","numCustAffected":75,"startTime":"27/12/2026 22:57","estRestoreTime":"28/12/2026 00:00","statusMessage":"","restoreTime":"28/12/2026 00:25","plannedOutageReason":""},
+{"outageId":"2899053","outageType":"Fault","point":{"c":"52.24121,-6.54709"},"location":"Killinick","plannerGroup":"Enniscorthy","numCustAffected":12,"startTime":"27/12/2026 16:07","estRestoreTime":"28/12/2026 10:00","statusMessage":"We apologise for the loss of supply.  We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""},
+{"outageId":"2899150","outageType":"Restored","point":{"c":"51.599760709951,-8.730957737391"},"location":"Clonakilty","plannerGroup":"Bandon,Dunmanway","numCustAffected":73,"startTime":"28/12/2026 05:54","estRestoreTime":"28/12/2026 10:30","statusMessage":"","restoreTime":"28/12/2026 07:33","plannedOutageReason":""},
+{"outageId":"2899159","outageType":"Fault","point":{"c":"54.12047,-7.57787"},"location":"Ballyconnell","plannerGroup":"Cavan,Sligo","numCustAffected":105,"startTime":"28/12/2026 07:14","estRestoreTime":"28/12/2026 10:45","statusMessage":"We apologise for the loss of supply. We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
 ],
 "snapshots":[
-{"at":"2026-12-28T01:00:34Z","outages":[0,1,2,3,4,5,6,7,8,9,10]}
+{"at":"2026-12-28T01:00:34Z","outages":[0,1,2,3,4,5,6,7,8,9,10]},
+{"at":"2026-12-28T07:49:10Z","outages":[0,11,3,5,6,12,13]}
 ]}
