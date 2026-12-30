@@ -1,0 +1,7 @@
+{"outages":[
+{"outageId":"2894595","outageType":"Planned","point":{"c":"54.18285,-10.0658"},"location":"Belmullet","plannerGroup":"Ballina","numCustAffected":51,"startTime":"15/12/2026 11:08","estRestoreTime":"15/12/2026 16:00","statusMessage":"We apologise for the loss of supply.  We are carrying out essential improvement / maintenance works in your area and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":"DIVERT AN OVERHEAD LINE"},
+{"outageId":"2899534","outageType":"Restored","point":{"c":"52.714845912258,-8.879734382981"},"location":"Rineanna","plannerGroup":"Ennis,Limerick","numCustAffected":590,"startTime":"29/12/2026 23:41","estRestoreTime":"30/12/2026 00:45","statusMessage":"","restoreTime":"30/12/2026 01:15","plannedOutageReason":""}
+],
+"snapshots":[
+{"at":"2026-12-30T03:00:03Z","outages":[0,1]}
+]}
