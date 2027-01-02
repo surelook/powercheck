@@ -9,5 +9,6 @@
 {"outageId":"2900286","outageType":"Fault","point":{"c":"52.73322,-8.53086"},"location":"Birdhill","plannerGroup":"Limerick,Roscrea,Thurles","numCustAffected":12,"startTime":"02/01/2027 00:55","estRestoreTime":"02/01/2027 02:45","statusMessage":"We apologise for the loss of supply. We are currently working to repair a fault affecting your premises and will restore power as quickly as possible.","restoreTime":"","plannedOutageReason":""}
 ],
 "snapshots":[
-{"at":"2027-01-02T01:57:23Z","outages":[0,1,2,3,4,5,6,7]}
+{"at":"2027-01-02T01:57:23Z","outages":[0,1,2,3,4,5,6,7]},
+{"at":"2027-01-02T08:43:12Z","outages":[0,5,7]}
 ]}
